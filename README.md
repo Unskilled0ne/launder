@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `launder` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # launder
 
 **User rich-text sanitized by an allowlist (nh3 / ammonia) — stored XSS proven blocked both ways in CI.**
